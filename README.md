@@ -41,8 +41,8 @@ The **Neon Gaming Engine** is my custom framework designed to simplify creating 
 
 | Game | Description | Link |
 |---|---|---|
-| 💣 **ATOMIC-BOMBERMAN (1997)** | Remake port for HTML5 game | [GitHub](https://github.com/quadrant2005/ATOMIC-BOMBERMAN) |
-| 🛡️ **NEON-DEFENCE** | Defender-type game | [GitHub](https://github.com/quadrant2005/NEON-DEFENCE) |
+| 💣 **ATOMIC-BOMBERMAN (1997)** | Remake port for HTML5 game | [GitHub](https://quadrant2005.github.io/ATOMIC-BOMBERMAN) |
+| 🛡️ **NEON-DEFENCE** | Defender-type game | [GitHub](https://quadrant2005.github.io/quadrant2005/NEON-DEFENCE) |
 | 🕹️ **NEON-ASTROID** | Defender/Asteroids hybrid | [GitHub](https://github.com/quadrant2005/NEON-ASTROID) |
 | 👾 **NEON-ZEON** | Arcade shoot 'em up | [GitHub](https://github.com/quadrant2005/NEON-ZEON) |
 | 🏙️ **NEON-STREETS** | Street brawler | [GitHub](https://github.com/quadrant2005/NEON-STREETS) |
