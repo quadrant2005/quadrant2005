@@ -48,7 +48,6 @@ The **Neon Gaming Engine** is my custom framework designed to simplify creating 
 | 🏙️ **NEON-STREETS** | Street brawler | [GitHub](https://quadrant2005.github.io/NEON-STREETS) |
 | 🥊 **NEON-FIGHTER** | Dojo brawler | [GitHub](https://quadrant2005.github.io/NEON-FIGHTER) |
 | 🦍 **NEON-KONG** | Kong-style arcade game | [GitHub](https://quadrant2005.github.io/NEON-KONG) |
-
 | ⛏️ **NEON-DIGGER** | Digger-style arcade game | [GitHub](https://quadrant2005.github.io/NEON-DIGGER) |
 | 💰 **NEON-JACK** | Arcade game | [GitHub](https://quadrant2005.github.io/NEON-JACK) |
 | ✈️ **NEON-JETS** | Jetpac Arcade game | [GitHub](https://quadrant2005.github.io/NEON-JETS) |
@@ -94,20 +93,14 @@ The **Neon Gaming Engine** is my custom framework designed to simplify creating 
 | Platform | Link |
 |---|---|
 | 💬 **Discord** | quadrant2005#8663 |
-| 📸 **Instagram** | [@quadrant2005](https://www.instagram.com/quadrant2005) |
 | ▶️ **YouTube** | [@quadrant2005](https://www.youtube.com/@quadrant2005) |
-| 𝕏 **X (Twitter)** | [@quadrant2005](https://x.com/quadrant2005) |
 | 🎮 **Twitch** | [quadrant2005](https://www.twitch.tv/quadrant2005) |
-| 📺 **TikTok** | [@quadrant2005](https://www.tiktok.com/@quadrant2005) |
 | 🎵 **SoundCloud** | [quadrant2005](https://soundcloud.com/quadrant2005) |
-| 💼 **Freelancer** | [u/quadrant2005](https://www.freelancer.com/u/quadrant2005) |
 | 📝 **Medium** | [@quadrant2005](https://medium.com/@quadrant2005) |
 | 💾 **Pastebin** | [u/quadrant2005](https://pastebin.com/u/quadrant2005) |
 | 🎮 **Steam** | [id/quadrant2005](https://steamcommunity.com/id/quadrant2005) |
 | 💼 **LinkedIn** | [Richard Steele](http://www.linkedin.com/in/richard-steele-435b355b) |
 | 🌐 **Website** | [teamrobotics.co.uk](http://www.teamrobotics.co.uk/) |
-| 📘 **Facebook** | [quadrant2005](https://www.facebook.com/quadrant2005) |
-| 📌 **Pinterest** | [quadrant2005](https://www.pinterest.com/quadrant2005) |
 | 💬 **WhatsApp Channel** | [Quadrant2005 Music](https://whatsapp.com/channel/0029Vb9GV3RId7nGr8MAp20L) |
 
 </div>
