@@ -42,25 +42,25 @@ The **Neon Gaming Engine** is my custom framework designed to simplify creating 
 | Game | Description | Link |
 |---|---|---|
 | 💣 **ATOMIC-BOMBERMAN (1997)** | Remake port for HTML5 game | [GitHub](https://quadrant2005.github.io/ATOMIC-BOMBERMAN) |
-| 🛡️ **NEON-DEFENCE** | Defender-type game | [GitHub](https://quadrant2005.github.io/quadrant2005/NEON-DEFENCE) |
-| 🕹️ **NEON-ASTROID** | Defender/Asteroids hybrid | [GitHub](https://github.com/quadrant2005/NEON-ASTROID) |
-| 👾 **NEON-ZEON** | Arcade shoot 'em up | [GitHub](https://github.com/quadrant2005/NEON-ZEON) |
-| 🏙️ **NEON-STREETS** | Street brawler | [GitHub](https://github.com/quadrant2005/NEON-STREETS) |
-| 🥊 **NEON-FIGHTER** | Dojo brawler | [GitHub](https://github.com/quadrant2005/NEON-FIGHTER) |
-| 🦍 **NEON-KONG** | Kong-style arcade game | [GitHub](https://github.com/quadrant2005/NEON-KONG) |
+| 🛡️ **NEON-DEFENCE** | Defender-type game | [GitHub](https://quadrant2005.github.io/NEON-DEFENCE) |
+| 🕹️ **NEON-ASTROID** | Defender/Asteroids hybrid | [GitHub](https://quadrant2005.github.io/NEON-ASTROID) |
+| 👾 **NEON-ZEON** | Arcade shoot 'em up | [GitHub](https://quadrant2005.github.io/NEON-ZEON) |
+| 🏙️ **NEON-STREETS** | Street brawler | [GitHub](https://quadrant2005.github.io/NEON-STREETS) |
+| 🥊 **NEON-FIGHTER** | Dojo brawler | [GitHub](https://quadrant2005.github.io/NEON-FIGHTER) |
+| 🦍 **NEON-KONG** | Kong-style arcade game | [GitHub](https://quadrant2005.github.io/NEON-KONG) |
 
-| ⛏️ **NEON-DIGGER** | Digger-style arcade game | [GitHub](https://github.com/quadrant2005/NEON-DIGGER) |
-| 💰 **NEON-JACK** | Arcade game | [GitHub](https://github.com/quadrant2005/NEON-JACK) |
-| ✈️ **NEON-JETS** | Jetpac Arcade game | [GitHub](https://github.com/quadrant2005/NEON-JETS) |
-| 📉 **NEON-PANG** | Bouncing ball arcade game | [GitHub](https://github.com/quadrant2005/NEON-PANG) |
-| 🪢 **NEON-ROPES** | Arcade game | [GitHub](https://github.com/quadrant2005/NEON-ROPES) |
+| ⛏️ **NEON-DIGGER** | Digger-style arcade game | [GitHub](https://quadrant2005.github.io/NEON-DIGGER) |
+| 💰 **NEON-JACK** | Arcade game | [GitHub](https://quadrant2005.github.io/NEON-JACK) |
+| ✈️ **NEON-JETS** | Jetpac Arcade game | [GitHub](https://quadrant2005.github.io/NEON-JETS) |
+| 📉 **NEON-PANG** | Bouncing ball arcade game | [GitHub](https://quadrant2005.github.io/NEON-PANG) |
+| 🪢 **NEON-ROPES** | Arcade game | [GitHub](https://quadrant2005.github.io/NEON-ROPES) |
 
 #### 🕹️ Other Interactive Projects
 
 | Project | Description | Link |
 |---|---|---|
-| 🎵 **Smart_Qplay** | HTML5 MP3 player with nostalgic Winamp-style visualizations | [GitHub](https://github.com/quadrant2005/Smart_Qplay) |
-| ✨ **Still-Here** | Short animation in HTML5 | [GitHub](https://github.com/quadrant2005/Still-Here) |
+| 🎵 **Smart_Qplay** | HTML5 MP3 player with nostalgic Winamp-style visualizations | [GitHub](https://quadrant2005.github.io/Smart_Qplay) |
+| ✨ **Still-Here** | Short animation in HTML5 | [GitHub](https://quadrant2005.github.io/Still-Here) |
 
 #### 🔧 Xbox 360 Projects
 
