@@ -64,6 +64,7 @@ The **Neon Gaming Engine** is my custom framework designed to simplify creating 
 #### 🔧 Xbox 360 Projects
 
 | Project | Description | Link |
+|---|---|---|
 | 💿 **X360WebServer** | Xbox 360 Web Server Sample in C++ (⭐ 7 stars) | [GitHub](https://github.com/quadrant2005/X360WebServer) |
 | 🎮 **XexLauncher** | Launch Xbox 360 XEX wrapped DLLs from a web interface (⭐ 7 stars) | [GitHub](https://github.com/quadrant2005/XexLauncher) |
 | ⚙️ **Quake2DedicatedServerFrameWork** | Quake II Dedicated Server Framework Example in C | [GitHub](https://github.com/quadrant2005/Quake2DedicatedServerFrameWork) |
@@ -71,6 +72,7 @@ The **Neon Gaming Engine** is my custom framework designed to simplify creating 
 #### 🔧 Pc Projects
 
 | Project | Description | Link |
+|---|---|---|
 | ⚙️ **Quake2DedicatedServerFrameWork** | Quake II Dedicated Server Framework Example in C | [GitHub](https://github.com/quadrant2005/Quake2DedicatedServerFrameWork) |
 
 #### 🔧 Amateur Radio Projects
@@ -92,16 +94,16 @@ The **Neon Gaming Engine** is my custom framework designed to simplify creating 
 
 | Platform | Link |
 |---|---|
-| 💬 **Discord** | [quadrant2005] (https://discord.com/users/quadrant2005)|
+| 👾 **Discord** | [quadrant2005](https://discord.com/users/quadrant2005) |
 | ▶️ **YouTube** | [@quadrant2005](https://www.youtube.com/@quadrant2005) |
-| 🎮 **Twitch** | [quadrant2005](https://www.twitch.tv/quadrant2005) |
-| 🎵 **SoundCloud** | [quadrant2005](https://soundcloud.com/quadrant2005) |
+| 🎥 **Twitch** | [quadrant2005](https://www.twitch.tv/quadrant2005) |
+| 🎧 **SoundCloud** | [quadrant2005](https://soundcloud.com/quadrant2005) |
 | 📝 **Medium** | [@quadrant2005](https://medium.com/@quadrant2005) |
-| 💾 **Pastebin** | [u/quadrant2005](https://pastebin.com/u/quadrant2005) |
-| 🎮 **Steam** | [id/quadrant2005](https://steamcommunity.com/id/quadrant2005) |
+| 📋 **Pastebin** | [u/quadrant2005](https://pastebin.com/u/quadrant2005) |
+| 🕹️ **Steam** | [id/quadrant2005](https://steamcommunity.com/id/quadrant2005) |
 | 💼 **LinkedIn** | [Richard Steele](http://www.linkedin.com/in/richard-steele-435b355b) |
 | 🌐 **Website** | [teamrobotics.co.uk](http://www.teamrobotics.co.uk/) |
-| 💬 **WhatsApp Channel** | [Quadrant2005 Music](https://whatsapp.com/channel/0029Vb9GV3RId7nGr8MAp20L) |
+| 📱 **WhatsApp Channel** | [Quadrant2005 Music](https://whatsapp.com/channel/0029Vb9GV3RId7nGr8MAp20L) |
 
 </div>
 
