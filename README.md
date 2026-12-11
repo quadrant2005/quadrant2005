@@ -41,35 +41,44 @@ The **Neon Gaming Engine** is my custom framework designed to simplify creating 
 
 | Game | Description | Link |
 |---|---|---|
+| 💣 **ATOMIC-BOMBERMAN (1997)** | Remake port for HTML5 game | [GitHub](https://github.com/quadrant2005/ATOMIC-BOMBERMAN) |
+| 🛡️ **NEON-DEFENCE** | Defender-type game | [GitHub](https://github.com/quadrant2005/NEON-DEFENCE) |
 | 🕹️ **NEON-ASTROID** | Defender/Asteroids hybrid | [GitHub](https://github.com/quadrant2005/NEON-ASTROID) |
 | 👾 **NEON-ZEON** | Arcade shoot 'em up | [GitHub](https://github.com/quadrant2005/NEON-ZEON) |
-| 🥊 **NEON-FIGHTER** | Dojo brawler | [GitHub](https://github.com/quadrant2005/NEON-FIGHTER) |
 | 🏙️ **NEON-STREETS** | Street brawler | [GitHub](https://github.com/quadrant2005/NEON-STREETS) |
-| 🛡️ **NEON-DEFENCE** | Defender-type game | [GitHub](https://github.com/quadrant2005/NEON-DEFENCE) |
+| 🥊 **NEON-FIGHTER** | Dojo brawler | [GitHub](https://github.com/quadrant2005/NEON-FIGHTER) |
+| 🦍 **NEON-KONG** | Kong-style arcade game | [GitHub](https://github.com/quadrant2005/NEON-KONG) |
+
 | ⛏️ **NEON-DIGGER** | Digger-style arcade game | [GitHub](https://github.com/quadrant2005/NEON-DIGGER) |
 | 💰 **NEON-JACK** | Arcade game | [GitHub](https://github.com/quadrant2005/NEON-JACK) |
-| ✈️ **NEON-JETS** | Arcade game | [GitHub](https://github.com/quadrant2005/NEON-JETS) |
-| 🦍 **NEON-KONG** | Kong-style arcade game | [GitHub](https://github.com/quadrant2005/NEON-KONG) |
+| ✈️ **NEON-JETS** | Jetpac Arcade game | [GitHub](https://github.com/quadrant2005/NEON-JETS) |
 | 📉 **NEON-PANG** | Bouncing ball arcade game | [GitHub](https://github.com/quadrant2005/NEON-PANG) |
 | 🪢 **NEON-ROPES** | Arcade game | [GitHub](https://github.com/quadrant2005/NEON-ROPES) |
 
-#### 🕹️ Other Games & Interactive Projects
+#### 🕹️ Other Interactive Projects
 
 | Project | Description | Link |
 |---|---|---|
-| 🌐 **Neocron-Offline-Full** | Complete offline client of the classic MMORPG Neocron for learning gameplay at your own pace | [GitHub](https://github.com/quadrant2005/Neocron-Offline-Full) |
-| 💣 **ATOMIC-BOMBERMAN** | Bomberman-style HTML5 game | [GitHub](https://github.com/quadrant2005/ATOMIC-BOMBERMAN) |
 | 🎵 **Smart_Qplay** | HTML5 MP3 player with nostalgic Winamp-style visualizations | [GitHub](https://github.com/quadrant2005/Smart_Qplay) |
 | ✨ **Still-Here** | Short animation in HTML5 | [GitHub](https://github.com/quadrant2005/Still-Here) |
 
-#### 🔧 Embedded & Systems Projects
+#### 🔧 Xbox 360 Projects
+
+| Project | Description | Link |
+| 💿 **X360WebServer** | Xbox 360 Web Server Sample in C++ (⭐ 7 stars) | [GitHub](https://github.com/quadrant2005/X360WebServer) |
+| 🎮 **XexLauncher** | Launch Xbox 360 XEX wrapped DLLs from a web interface (⭐ 7 stars) | [GitHub](https://github.com/quadrant2005/XexLauncher) |
+| ⚙️ **Quake2DedicatedServerFrameWork** | Quake II Dedicated Server Framework Example in C | [GitHub](https://github.com/quadrant2005/Quake2DedicatedServerFrameWork) |
+
+#### 🔧 Pc Projects
+
+| Project | Description | Link |
+| ⚙️ **Quake2DedicatedServerFrameWork** | Quake II Dedicated Server Framework Example in C | [GitHub](https://github.com/quadrant2005/Quake2DedicatedServerFrameWork) |
+
+#### 🔧 Amateur Radio Projects
 
 | Project | Description | Link |
 |---|---|---|
 | 📡 **UHSDR** | SDR firmware and bootloader with configuration files for Eclipse, EmBitz and Makefile (⭐ 2 stars) | [GitHub](https://github.com/quadrant2005/UHSDR) |
-| 💿 **X360WebServer** | Xbox 360 Web Server Sample in C++ (⭐ 7 stars) | [GitHub](https://github.com/quadrant2005/X360WebServer) |
-| 🎮 **XexLauncher** | Launch Xbox 360 XEX wrapped DLLs from a web interface (⭐ 7 stars) | [GitHub](https://github.com/quadrant2005/XexLauncher) |
-| ⚙️ **Quake2DedicatedServerFrameWork** | Quake II Dedicated Server Framework Example in C | [GitHub](https://github.com/quadrant2005/Quake2DedicatedServerFrameWork) |
 | 📻 **FT** | FT-8/7 amateur radio digital modes control example (⭐ 1 star) | [GitHub](https://github.com/quadrant2005/FT) |
 
 #### 👤 Profile Page
