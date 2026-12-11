@@ -95,7 +95,7 @@ The **Neon Gaming Engine** is my custom framework designed to simplify creating 
 | Platform | Link |
 |---|---|
 | 👾 **Discord** | [quadrant2005](https://discord.com/users/quadrant2005) |
-| ▶️ **YouTube** | [@quadrant2005](https://www.youtube.com/@quadrant2005) |
+| ![YouTube](https://img.shields.io/badge/-%20-FF0000?style=flat-square&logo=youtube&logoColor=white) **YouTube** | [@quadrant2005](https://www.youtube.com/@quadrant2005) |
 | 🎥 **Twitch** | [quadrant2005](https://www.twitch.tv/quadrant2005) |
 | 🎧 **SoundCloud** | [quadrant2005](https://soundcloud.com/quadrant2005) |
 | 📝 **Medium** | [@quadrant2005](https://medium.com/@quadrant2005) |
