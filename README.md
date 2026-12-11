@@ -33,25 +33,50 @@ I'm an old school programmer who's been writing code since I was 11. C is my wea
 | **Tools** | Git, Make, Eclipse, EmBitz, Xcode |
 | **Gaming** | Neon Gaming Engine, WebGL, Canvas API |
 
-### 🏆 Featured Projects
+### 🏆 All Projects
 
-#### 🎮 [NEON-ASTROID](https://github.com/quadrant2005/NEON-ASTROID) — Retro Arcade Hybrid
-Defender/Asteroids hybrid built with the Neon Gaming Engine. Browser-based retro gaming at its finest.
+#### 🎮 Neon Gaming Engine — Retro Browser Games
 
-#### 📡 [UHSDR](https://github.com/quadrant2005/UHSDR) — SDR Firmware & Bootloader
-Firmware and bootloader for Software Defined Radio, configuration files for Eclipse, EmBitz and Makefile.
+The **Neon Gaming Engine** is my custom framework designed to simplify creating browser-based retro games in HTML5/JavaScript — playable on any platform with a modern web browser.
 
-#### 💿 [X360WebServer](https://github.com/quadrant2005/X360WebServer) — Xbox 360 Web Server Sample
-C++ based web server sample for Xbox 360 homebrew (⭐ 7 stars).
+| Game | Description | Link |
+|---|---|---|
+| 🕹️ **NEON-ASTROID** | Defender/Asteroids hybrid | [GitHub](https://github.com/quadrant2005/NEON-ASTROID) |
+| 👾 **NEON-ZEON** | Arcade shoot 'em up | [GitHub](https://github.com/quadrant2005/NEON-ZEON) |
+| 🥊 **NEON-FIGHTER** | Dojo brawler | [GitHub](https://github.com/quadrant2005/NEON-FIGHTER) |
+| 🏙️ **NEON-STREETS** | Street brawler | [GitHub](https://github.com/quadrant2005/NEON-STREETS) |
+| 🛡️ **NEON-DEFENCE** | Defender-type game | [GitHub](https://github.com/quadrant2005/NEON-DEFENCE) |
+| ⛏️ **NEON-DIGGER** | Digger-style arcade game | [GitHub](https://github.com/quadrant2005/NEON-DIGGER) |
+| 💰 **NEON-JACK** | Arcade game | [GitHub](https://github.com/quadrant2005/NEON-JACK) |
+| ✈️ **NEON-JETS** | Arcade game | [GitHub](https://github.com/quadrant2005/NEON-JETS) |
+| 🦍 **NEON-KONG** | Kong-style arcade game | [GitHub](https://github.com/quadrant2005/NEON-KONG) |
+| 📉 **NEON-PANG** | Bouncing ball arcade game | [GitHub](https://github.com/quadrant2005/NEON-PANG) |
+| 🪢 **NEON-ROPES** | Arcade game | [GitHub](https://github.com/quadrant2005/NEON-ROPES) |
 
-#### 🎮 [XexLauncher](https://github.com/quadrant2005/XexLauncher) — XEX Wrapper Launcher
-Launch Xbox 360 XEX wrapped DLLs from a web interface.
+#### 🕹️ Other Games & Interactive Projects
 
-#### 🕹️ [Neocron-Offline-Full](https://github.com/quadrant2005/Neocron-Offline-Full) — Neocron Offline Client
-Complete offline version of the classic MMORPG Neocron for learning gameplay at your own pace.
+| Project | Description | Link |
+|---|---|---|
+| 🌐 **Neocron-Offline-Full** | Complete offline client of the classic MMORPG Neocron for learning gameplay at your own pace | [GitHub](https://github.com/quadrant2005/Neocron-Offline-Full) |
+| 💣 **ATOMIC-BOMBERMAN** | Bomberman-style HTML5 game | [GitHub](https://github.com/quadrant2005/ATOMIC-BOMBERMAN) |
+| 🎵 **Smart_Qplay** | HTML5 MP3 player with nostalgic Winamp-style visualizations | [GitHub](https://github.com/quadrant2005/Smart_Qplay) |
+| ✨ **Still-Here** | Short animation in HTML5 | [GitHub](https://github.com/quadrant2005/Still-Here) |
 
-#### 📻 [FT](https://github.com/quadrant2005/FT) — FT8/7 Control Example
-Example control application for amateur radio digital modes FT-8 and FT-4.
+#### 🔧 Embedded & Systems Projects
+
+| Project | Description | Link |
+|---|---|---|
+| 📡 **UHSDR** | SDR firmware and bootloader with configuration files for Eclipse, EmBitz and Makefile (⭐ 2 stars) | [GitHub](https://github.com/quadrant2005/UHSDR) |
+| 💿 **X360WebServer** | Xbox 360 Web Server Sample in C++ (⭐ 7 stars) | [GitHub](https://github.com/quadrant2005/X360WebServer) |
+| 🎮 **XexLauncher** | Launch Xbox 360 XEX wrapped DLLs from a web interface (⭐ 7 stars) | [GitHub](https://github.com/quadrant2005/XexLauncher) |
+| ⚙️ **Quake2DedicatedServerFrameWork** | Quake II Dedicated Server Framework Example in C | [GitHub](https://github.com/quadrant2005/Quake2DedicatedServerFrameWork) |
+| 📻 **FT** | FT-8/7 amateur radio digital modes control example (⭐ 1 star) | [GitHub](https://github.com/quadrant2005/FT) |
+
+#### 👤 Profile Page
+
+| Project | Description | Link |
+|---|---|---|
+| 🏠 **quadrant2005** | This profile README page | [GitHub](https://github.com/quadrant2005/quadrant2005) |
 
 ### 🌐 Connect With Me
 
