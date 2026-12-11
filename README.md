@@ -7,7 +7,7 @@
 
 </div>
 
-## 🚀 Richard | quadrant2005 — Old School C Programmer & Retro Gaming Enthusiast
+## 👾 Richard | quadrant2005 — Old School C Programmer & Retro Gaming Enthusiast
 
 <div align="center">
 
