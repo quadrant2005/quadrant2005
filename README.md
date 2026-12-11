@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[![Discord](https://img.shields.io/badge/Discord-quadrant2005%238663-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/quadrant2005)
+[![Discord](https://img.shields.io/badge/Discord-quadrant2005?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/quadrant2005)
 [![PayPal](https://img.shields.io/badge/PayPal-donate-yellow?style=for-the-badge&logo=paypal)](https://paypal.me/quadrant2005)
 
 </div>
