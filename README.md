@@ -37,7 +37,7 @@ I'm an old school programmer who's been writing code since I was 11. C is my wea
 
 #### 🎮 Neon Gaming Engine — Retro Browser Games
 
-The **Neon Gaming Engine** is my custom framework designed to simplify creating browser-based retro games in HTML5/JavaScript — playable on any platform with a modern web browser.
+The **Neon Gaming Engine** is my custom framework designed to simplify creating browser-based retro games in HTML5/JavaScript — playable on any platform with a modern web browser. (Best played with a games controller)
 
 | Game | Description | Link |
 |---|---|---|
