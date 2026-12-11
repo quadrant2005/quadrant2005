@@ -67,7 +67,6 @@ The **Neon Gaming Engine** is my custom framework designed to simplify creating 
 |---|---|---|
 | 💿 **X360WebServer** | Xbox 360 Web Server Sample in C++ (⭐ 7 stars) | [GitHub](https://github.com/quadrant2005/X360WebServer) |
 | 🎮 **XexLauncher** | Launch Xbox 360 XEX wrapped DLLs from a web interface (⭐ 7 stars) | [GitHub](https://github.com/quadrant2005/XexLauncher) |
-| ⚙️ **Quake2DedicatedServerFrameWork** | Quake II Dedicated Server Framework Example in C | [GitHub](https://github.com/quadrant2005/Quake2DedicatedServerFrameWork) |
 
 #### 🔧 Pc Projects
 
