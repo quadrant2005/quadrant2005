@@ -98,10 +98,8 @@ The **Neon Gaming Engine** is my custom framework designed to simplify creating 
 | ![YouTube](https://img.shields.io/badge/-%20-FF0000?style=flat-square&logo=youtube&logoColor=white) **YouTube** | [@quadrant2005](https://www.youtube.com/@quadrant2005) |
 | 🎥 **Twitch** | [quadrant2005](https://www.twitch.tv/quadrant2005) |
 | 🎧 **SoundCloud** | [quadrant2005](https://soundcloud.com/quadrant2005) |
-| 📝 **Medium** | [@quadrant2005](https://medium.com/@quadrant2005) |
 | 📋 **Pastebin** | [u/quadrant2005](https://pastebin.com/u/quadrant2005) |
 | 🕹️ **Steam** | [id/quadrant2005](https://steamcommunity.com/id/quadrant2005) |
-| 💼 **LinkedIn** | [Richard Steele](http://www.linkedin.com/in/richard-steele-435b355b) |
 | 🌐 **Website** | [teamrobotics.co.uk](http://www.teamrobotics.co.uk/) |
 | 📱 **WhatsApp Channel** | [Quadrant2005 Music](https://whatsapp.com/channel/0029Vb9GV3RId7nGr8MAp20L) |
 
