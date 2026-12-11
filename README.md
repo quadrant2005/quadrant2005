@@ -50,7 +50,7 @@ The **Neon Gaming Engine** is my custom framework designed to simplify creating 
 | 🦍 **NEON-KONG** | Kong-style arcade game | [GitHub](https://quadrant2005.github.io/NEON-KONG) |
 | ⛏️ **NEON-DIGGER** | Digger-style arcade game | [GitHub](https://quadrant2005.github.io/NEON-DIGGER) |
 | 💰 **NEON-JACK** | Bomb Jack Arcade game | [GitHub](https://quadrant2005.github.io/NEON-JACK) |
-| ✈️ **NEON-JETS** | Jetpac Arcade game | [GitHub](https://quadrant2005.github.io/NEON-JETS) |
+| ✈️ **NEON-JETS** | Jetpac-style game | [GitHub](https://quadrant2005.github.io/NEON-JETS) |
 | 📉 **NEON-PANG** | Bouncing ball arcade game | [GitHub](https://quadrant2005.github.io/NEON-PANG) |
 | 🪢 **NEON-ROPES** | Arcade game | [GitHub](https://quadrant2005.github.io/NEON-ROPES) |
 
